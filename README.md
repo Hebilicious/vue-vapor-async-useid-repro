@@ -32,6 +32,6 @@ The same app with `defineAsyncComponent` and `createSSRApp` (no Vapor) gives the
 
 ## Fix
 
-Issue: ISSUE_URL
+Issue: https://github.com/Hebilicious/core/issues/1
 
-Pull request: PR_URL
+Pull request: https://github.com/Hebilicious/core/pull/2 (into the `minor` branch, where the Vapor code is)
