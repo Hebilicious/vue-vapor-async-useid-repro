@@ -32,6 +32,6 @@ The same app with `defineAsyncComponent` and `createSSRApp` (no Vapor) gives the
 
 ## Fix
 
-Issue: https://github.com/Hebilicious/core/issues/1
+Issue: https://github.com/vuejs/core/issues/16537
 
-Pull request: https://github.com/Hebilicious/core/pull/2 (into the `minor` branch, where the Vapor code is)
+Pull request: https://github.com/vuejs/core/pull/16538 (into the `minor` branch, where the Vapor code is)
